@@ -2,7 +2,7 @@
 <?php
 // Buku tamu (aplikasi acuan P5 sampai Tugas Besar)
 const PEMILIK = "24161562014 - Maharani Palupi";
-const VERSI = "1.0";
+const VERSI = "2.0";
 
 // Konfigurasi database dari environment variable
 function db(int $timeout = 5): PDO {
